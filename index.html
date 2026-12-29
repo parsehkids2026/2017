@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parseh Kids — Google World | دنیای هنر، خلاقیت و فناوری Google</title>
+<meta name="description" content="صفحه هنر، خلاقیت، فناوری و تجربه‌های تعاملی Google برای کودکان ۷ تا ۱۴ سال">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Vazirmatn:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bd:#1d1b3a;--sh:#1d1b3a;--surf:#fff;--tx:#1d1b3a;--a1:#12b5cb;--a2:#6c4bff;--botbg:#d9f6ff;--sysbg:#fff4de;--chipbg:#e4d9ff;--pat1:#f4f0ff;--pat2:#fbf9ff;--ink:#1d1b3a;--violet:#6c4bff;--blue:#2f7bff;--cyan:#12b5cb;--teal:#0e9aa7;--pink:#ff4f8b;--orange:#ff8a1f;--yellow:#ffc933;--green:#22c07a;--red:#f43f5e;--cream:#fff7e6;--muted:#5b5a7a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:'Fredoka','Vazirmatn','Segoe UI',Tahoma,sans-serif;color:var(--ink);line-height:1.9;background:linear-gradient(160deg,#fff1d6 0%,#e8f7ff 50%,#f3e8ff 100%);background-attachment:fixed}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--violet);outline-offset:2px;border-radius:8px}
+code{direction:ltr;unicode-bidi:isolate}
+
+/* top */
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 28px;background:#fff;border-bottom:4px solid var(--ink);position:sticky;top:0;z-index:30;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px}.logo{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--violet),var(--blue));color:#fff;display:grid;place-items:center;font-weight:700;font-size:1.7rem;box-shadow:4px 4px 0 var(--ink)}.brand h1{margin:0;font-size:1.6rem;font-weight:900;line-height:1.2}.brand p{margin:0;font-size:.85rem;color:var(--muted)}
+.dots{display:flex;gap:5px;padding:8px 10px;border:3px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);background:#fff}
+.dots i{width:11px;height:11px;border-radius:50%;display:block}
+.dots i:nth-child(1){background:#38bdf8}.dots i:nth-child(2){background:var(--red)}.dots i:nth-child(3){background:#fbbf24}.dots i:nth-child(4){background:#34d399}
+.top-actions{display:flex;gap:10px;flex-wrap:wrap}
+.pill{font-weight:800;padding:10px 20px;border-radius:30px;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:var(--yellow);text-decoration:none;font-size:.95rem}
+.pill.alt{background:#d9f6ff}
+.pill:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+
+/* layout */
+.layout{max-width:1300px;margin:0 auto;padding:24px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(320px,1fr);gap:26px;align-items:start}
+.col-main{min-width:0}
+.sub{font-size:1.25rem;font-weight:900;margin:22px 0 10px}
+.note{font-size:.9rem;color:var(--muted)}
+.kicker{display:inline-block;background:var(--ink);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.06em;padding:3px 14px;border-radius:20px}
+.mega{font-size:clamp(1.8rem,4.2vw,2.8rem);font-weight:900;line-height:1.35;margin:10px 0}
+.mega em{font-style:normal;background:linear-gradient(90deg,var(--pink),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.1rem;font-weight:600}
+
+/* hero */
+.hero{background:#fff;border:3px solid var(--ink);border-radius:26px;box-shadow:7px 7px 0 var(--ink);padding:24px;position:relative;overflow:hidden;background-image:radial-gradient(circle at 10% 15%,#ffe9b0 0,transparent 34%),radial-gradient(circle at 92% 90%,#d9f6ff 0,transparent 40%),radial-gradient(circle at 90% 8%,#ffd9ec 0,transparent 30%)}
+.strip{position:absolute;top:0;left:0;right:0;height:8px;display:flex}.strip i{flex:1}
+.strip i:nth-child(1){background:#38bdf8}.strip i:nth-child(2){background:var(--red)}.strip i:nth-child(3){background:#fbbf24}.strip i:nth-child(4){background:#34d399}
+.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.toc-i{display:flex;align-items:center;gap:10px;border:3px solid var(--ink);border-radius:16px;box-shadow:3px 3px 0 var(--ink);padding:8px 12px;font-weight:800;text-align:right;background:var(--tint);line-height:1.5}
+.toc-i b{width:34px;height:34px;border-radius:10px;border:3px solid var(--ink);display:grid;place-items:center;flex:none;background:#fff}
+.toc-i.done b{background:var(--green)}
+.toc-i:hover{transform:translate(-2px,-2px)}
+.hprog{display:flex;align-items:center;gap:12px;font-weight:700;font-size:.9rem}
+.hbar{flex:1;height:16px;border:3px solid var(--ink);border-radius:20px;background:#fff;overflow:hidden}
+.hbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--cyan),var(--violet));transition:width .4s}
+
+/* awaits */
+.awaits{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:8px 0 6px}
+.aw{border:3px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--ink);padding:16px;background:var(--tint)}
+.aw .ic{font-size:2.2rem;line-height:1.2}.aw h4{margin:6px 0 2px;font-size:1.05rem;font-weight:900}.aw p{margin:0;font-size:.88rem}
+
+/* drawers: each station has its own colours */
+.drawer{--c1:#6c4bff;--c2:#2f7bff;--tint:#eef1ff;--hc:#fff;border-radius:22px;margin:22px 0;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);overflow:hidden;background:var(--tint)}
+.drawer-head{width:100%;display:flex;align-items:center;gap:14px;padding:16px 20px;border:0;color:var(--hc);text-align:right;background:linear-gradient(120deg,var(--c1),var(--c2))}
+.num{width:44px;height:44px;border-radius:12px;background:#fff;color:var(--ink);display:grid;place-items:center;font-weight:900;font-size:1.25rem;flex:none;border:3px solid var(--ink)}
+.ttl{flex:1;font-size:1.2rem;font-weight:900;line-height:1.5}
+.ttl small{display:block;font-size:.8rem;font-weight:600;opacity:.95}
+.arrow{font-size:1.4rem;transition:transform .3s}.open>.drawer-head .arrow{transform:rotate(180deg)}
+.drawer-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease;visibility:hidden}
+.open>.drawer-body{grid-template-rows:1fr;visibility:visible}
+.inner{overflow:hidden;min-height:0;padding:0 22px}.open .inner{padding:22px 22px 28px;overflow:visible}
+.s-intro{--c1:#6c4bff;--c2:#2f7bff;--tint:#eceaff}
+.s1{--c1:#0e9aa7;--c2:#12b5cb;--tint:#dff7fa}
+.s2{--c1:#ff8a1f;--c2:#ffc933;--tint:#fff0d9;--hc:var(--ink)}
+.s3{--c1:#22c07a;--c2:#0e9aa7;--tint:#e1f8ec}
+.s4{--c1:#ff4f8b;--c2:#9b4dff;--tint:#ffe4f0}
+.s5{--c1:#f43f5e;--c2:#2f7bff;--tint:#fff8d1}
+.s5 .drawer-head{background:linear-gradient(120deg,#f43f5e,#ffc933 55%,#2f7bff);color:var(--ink)}
+.s6{--c1:#3a3358;--c2:#7c5cff;--tint:#ece7f8}
+
+/* panels */
+.panel{border-radius:20px;padding:20px;margin:18px 0;border:3px solid var(--ink);background:#fff}
+.p-main{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff}
+.s2 .p-main,.s5 .p-main{color:var(--ink)}
+.p-soft{background:#fff}.p-tint{background:var(--tint)}
+.p-sun{background:linear-gradient(135deg,#fff0c2,#ffd8a8)}
+.panel h4{margin:0 0 8px;font-size:1.2rem;font-weight:900}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:30px;border:3px solid var(--ink);font-weight:800;color:var(--ink);text-decoration:none;box-shadow:4px 4px 0 var(--ink);margin:6px 0 6px 8px;background:var(--yellow);transition:transform .15s;line-height:1.7}
+.btn:hover{transform:translate(-2px,-2px)}.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn.go{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff}
+.s2 .btn.go,.s5 .btn.go{color:var(--ink)}
+.btn.w{background:#fff}.btn.cy{background:var(--cyan);color:#fff}.btn.pk{background:var(--pink);color:#fff}.btn.vi{background:var(--violet);color:#fff}.btn.gr{background:var(--green)}
+.btnrow{display:flex;flex-wrap:wrap}
+.helpers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.helpers .btn{margin:0;justify-content:center;background:#fff;box-shadow:3px 3px 0 var(--ink);font-size:.9rem}
+.helpers .btn.rec{background:var(--red);color:#fff;animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.6}}
+.bubble{padding:14px 18px;border-radius:16px;margin:12px 0;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:#fff}
+.b-a{background:#fff1c2}.b-p{background:#ece1ff}.b-g{background:#d7f7e6}.b-t{background:#fff;border-style:dashed;font-weight:800}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:10px 0}
+.chip{padding:10px 14px;border-radius:16px;font-weight:700;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);text-align:center;background:#fff}
+.c-a{background:#ffd6e4}.c-b{background:#cfe8ff}.c-c{background:#d4f5e2}.c-d{background:#ffe9b0}.c-e{background:#e4d9ff}
+.steps{counter-reset:s;list-style:none;margin:10px 0;padding:0;display:grid;gap:10px}
+.steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:8px 14px;font-weight:600}
+.steps li::before{content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:var(--c1);color:#fff;border:3px solid var(--ink);display:grid;place-items:center;font-weight:900}
+.s2 .steps li::before,.s5 .steps li::before{color:var(--ink);background:var(--c2)}
+
+/* videos */
+.video-slot{background:#fff;border:3px dashed var(--ink);border-radius:20px;aspect-ratio:16/9;max-height:420px;width:100%;display:grid;place-items:center;text-align:center;padding:20px;background-image:repeating-linear-gradient(135deg,#f4f0ff 0 14px,#fbf9ff 14px 28px)}
+.video-slot .play{width:70px;height:70px;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);display:grid;place-items:center;font-size:1.8rem;margin:0 auto 8px}
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:14px 0}
+.vbox{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:12px;box-shadow:5px 5px 0 var(--ink)}.vbox h5{margin:0 0 8px;font-size:1rem;font-weight:900}
+.vbox video{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;display:block}
+.vmiss{margin:8px 0 0;padding:8px 12px;border-radius:12px;background:#fff4de;border:2px dashed var(--ink);font-size:.85rem}
+
+/* compare */
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.cmp>div{border:3px solid var(--ink);border-radius:18px;padding:16px;box-shadow:4px 4px 0 var(--ink)}
+.cmp .old{background:#fff1c2}.cmp .new{background:#d7f7e6}
+.cmp h5{margin:0 0 8px;font-size:1.05rem;font-weight:900}.cmp ul{margin:0;padding-right:20px;font-size:.92rem}
+
+/* game cards (blob / kandinsky) */
+.thumb{display:grid;place-items:center;min-height:150px;border:3px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--ink);font-size:5rem;margin:6px 0 16px;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.thumb span{filter:drop-shadow(4px 4px 0 rgba(29,27,58,.35))}
+.thumb .rib{position:absolute;top:10px;right:10px;background:var(--pink);color:#fff;font-weight:900;font-size:.8rem;border:3px solid var(--ink);border-radius:14px;padding:0 10px;transform:rotate(6deg)}
+.blobs{display:flex;gap:10px;align-items:flex-end;font-size:0}
+.blobs i{display:block;width:62px;border:3px solid var(--ink);border-radius:50% 50% 45% 45%;animation:bob 2.2s ease-in-out infinite}
+.blobs i:nth-child(1){height:90px;background:#ff8a1f}.blobs i:nth-child(2){height:110px;background:#12b5cb;animation-delay:.3s}.blobs i:nth-child(3){height:80px;background:#ffc933;animation-delay:.6s}.blobs i:nth-child(4){height:100px;background:#ff4f8b;animation-delay:.9s}
+@keyframes bob{50%{transform:translateY(-12px) scaleY(1.05)}}
+.kand{display:flex;gap:14px;align-items:center;font-size:0}
+.kand i{display:block;border:3px solid var(--ink)}
+.kand i:nth-child(1){width:80px;height:80px;background:#ffc933;border-radius:50%}.kand i:nth-child(2){width:70px;height:70px;background:#f43f5e}.kand i:nth-child(3){width:0;height:0;border:0;border-left:42px solid transparent;border-right:42px solid transparent;border-bottom:76px solid #2f7bff}
+
+/* discovery / notebook */
+.disc{background:#fff;border:3px solid var(--ink);border-radius:20px;box-shadow:4px 4px 0 var(--ink);padding:18px;margin:20px 0}
+.disc h4{margin:0 0 8px;font-size:1.05rem;font-weight:900}
+textarea,.field{width:100%;border-radius:14px;border:3px solid var(--ink);padding:10px 12px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:100px;margin:6px 0;resize:vertical}
+.donebox{display:flex;align-items:center;gap:10px;font-weight:800;margin:12px 0 0;background:#fff;border:3px solid var(--ink);border-radius:30px;padding:4px 16px;width:fit-content;cursor:pointer}
+.donebox input{width:22px;height:22px;accent-color:var(--green)}
+.gallery{background:#fff;border:3px solid var(--ink);border-radius:26px;box-shadow:6px 6px 0 var(--ink);padding:24px;margin-top:34px}
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:14px}
+.empty{grid-column:1/-1;text-align:center;padding:36px 16px;border:3px dashed var(--ink);border-radius:20px;background:#fffaf0}
+.gi{border:3px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink);overflow:hidden;background:var(--tint,#fff);position:relative}
+.gi img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:3px solid var(--ink)}
+.gi .gt{padding:10px 14px;font-size:.9rem}.gi .gt b{display:block;font-size:.8rem}
+.gi .del{position:absolute;top:8px;left:8px;width:32px;height:32px;border-radius:50%;border:3px solid var(--ink);background:#fff}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:12px 0;font-weight:800}
+.flow span{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:4px 14px}
+.dl{margin-top:34px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;border:3px solid var(--ink);border-radius:26px;box-shadow:6px 6px 0 var(--ink);padding:22px 26px;background:linear-gradient(135deg,#d7f7e6,#d9f6ff)}
+.dl h3{margin:0 0 4px}.dl p{margin:0;font-size:.9rem}
+
+/* glossary dialog */
+dialog{border:3px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 var(--ink);padding:0;max-width:min(720px,94vw);width:100%;background:#fff;color:var(--ink)}
+dialog::backdrop{background:rgba(29,27,58,.55)}
+.dg-h{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:linear-gradient(120deg,var(--cyan),var(--violet));color:#fff}
+.dg-h h3{margin:0}.dg-h button{border:3px solid var(--ink);border-radius:50%;width:38px;height:38px;background:#fff;color:var(--ink)}
+.dg-b{padding:14px 20px 20px;max-height:70vh;overflow:auto}
+.gl-g{margin:12px 0 4px;font-weight:900;padding:2px 14px;border-radius:14px;border:3px solid var(--ink);display:inline-block}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.gl div{display:flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:12px;padding:2px 10px;background:#fff;font-weight:600}
+.gl b{direction:ltr;unicode-bidi:isolate;font-weight:800}
+.gl button{margin-inline-start:auto;width:32px;height:32px;border-radius:50%;border:2px solid var(--ink);background:var(--cyan);color:#fff;flex:none}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#fff;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:30px;padding:5px 22px;z-index:60;font-weight:800;max-width:92vw;text-align:center}
+footer{text-align:center;padding:26px;color:var(--muted);font-size:.85rem}
+
+@media(max-width:980px){.layout{grid-template-columns:minmax(0,1fr);padding:14px}.top{padding:10px 14px}}
+@media(max-width:560px){.inner,.open .inner{padding-left:14px;padding-right:14px}.drawer-head{padding:12px}.ttl{font-size:1.05rem}.hero{padding:16px}.btn{padding:9px 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* ===== Parseh Agent window — shared by every Parseh Kids package (same markup, same behaviour; only the theme variables change) ===== */
+.col-agent{position:sticky;top:96px;min-width:0}
+.agent{border:3px solid var(--bd);border-radius:24px;box-shadow:7px 7px 0 var(--sh);background:var(--surf);color:var(--tx);overflow:hidden;display:flex;flex-direction:column;height:min(640px,calc(100vh - 130px))}
+.agent-head{display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(120deg,var(--a1),var(--a2));color:#fff;flex-wrap:wrap}
+.agent-head h2{margin:0;font-size:1.2rem;font-weight:900}.agent-head p{margin:0;font-size:.8rem;opacity:.95}
+.avatar{width:48px;height:48px;border-radius:50%;background:var(--yellow);border:3px solid var(--bd);display:grid;place-items:center;font-size:1.6rem;flex:none}
+.status{margin-inline-start:auto;display:flex;align-items:center;gap:6px;background:#fff;color:#1d1b3a;border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:800}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--orange);animation:agpulse 1.2s infinite}.status.online i{background:var(--green);animation:none}
+@keyframes agpulse{50%{opacity:.25}}
+.agent-msgs{flex:1;overflow-y:auto;padding:14px;background:repeating-linear-gradient(135deg,var(--pat1) 0 14px,var(--pat2) 14px 28px);display:flex;flex-direction:column;gap:10px}
+.msg{max-width:88%;padding:10px 14px;border-radius:16px;border:3px solid var(--bd);font-size:.95rem;line-height:1.7;background:var(--surf);color:var(--tx);white-space:pre-wrap;overflow-wrap:anywhere}
+.msg.user{align-self:flex-start;background:var(--yellow);color:#1d1b3a}.msg.bot{align-self:flex-end;background:var(--botbg)}
+.msg.sys{align-self:center;background:var(--sysbg);font-size:.85rem;text-align:center;border-style:dashed}
+.agent-quick{display:flex;gap:6px;padding:8px 12px;flex-wrap:wrap;border-top:3px solid var(--bd);background:var(--surf)}
+.agent-quick button{border:2px solid var(--bd);border-radius:16px;background:var(--chipbg);color:var(--tx);font:inherit;font-size:.82rem;font-weight:700;padding:2px 10px;cursor:pointer}
+.agent-input{display:flex;gap:8px;padding:10px 12px;border-top:3px solid var(--bd);background:var(--surf)}
+.agent-input input{flex:1;min-width:0;border:3px solid var(--bd);border-radius:20px;padding:8px 14px;font:inherit;background:var(--surf);color:var(--tx)}
+.agent-input button{width:46px;border:3px solid var(--bd);border-radius:50%;cursor:pointer;font-size:1.1rem;background:var(--cyan);color:#fff}.agent-input .mic{background:var(--pink)}.mic.rec{animation:agpulse .8s infinite}.mic:disabled{opacity:.4;cursor:not-allowed}
+@media(max-width:980px){.col-agent{position:static}.agent{height:520px}}
+
+/* promo effects */
+.ticker{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;border-bottom:4px solid var(--ink);direction:ltr}
+.tk{display:inline-flex;gap:38px;padding:6px 0;animation:tick 38s linear infinite;font-weight:800;font-size:.9rem}
+.tk span:nth-child(7n+1){color:#ffc933}.tk span:nth-child(7n+2){color:#7ee8c4}.tk span:nth-child(7n+3){color:#ff9fc4}.tk span:nth-child(7n+4){color:#8fd3ff}.tk span:nth-child(7n+5){color:#ffd08a}.tk span:nth-child(7n+6){color:#d6c5ff}
+@keyframes tick{to{transform:translateX(-50%)}}
+.fl{position:absolute;font-size:2rem;opacity:.9;animation:flo 5s ease-in-out infinite;pointer-events:none}
+.f1{top:16px;left:22px}.f2{top:70px;left:90px;animation-delay:.8s}.f3{bottom:64px;left:30px;animation-delay:1.6s}.f4{top:20px;left:150px;animation-delay:2.4s}
+@keyframes flo{50%{transform:translateY(-14px) rotate(8deg)}}
+.hero>*:not(.fl):not(.strip){position:relative}
+.drawer-head{transition:filter .2s}.drawer-head:hover{filter:brightness(1.07)}
+.drawer{transition:transform .2s}.drawer:hover{transform:translate(-2px,-2px)}
+.aw{transition:transform .2s}.aw:hover{transform:translateY(-5px) rotate(-1deg)}
+.btn.go,.pill{background-size:200% 100%}
+.btn.go{position:relative;overflow:hidden}
+.btn.go::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);animation:sheen 3.6s infinite}
+@keyframes sheen{60%,100%{transform:translateX(120%)}}
+.cf{position:fixed;top:-20px;font-size:1.6rem;z-index:80;pointer-events:none;animation:cfall 1.8s ease-in forwards}
+@keyframes cfall{to{transform:translateY(105vh) rotate(540deg);opacity:.8}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">P</span><div><h1>پارسه کیدز</h1><p>Parseh Kids — Google World · جایی برای کشف، ساختن و یاد گرفتن</p></div></div>
+  <div class="top-actions">
+    <button type="button" class="pill alt" id="btnLang">🌍 زبان را ساده کن</button>
+    <a class="pill" href="#agent-window">🤖 دستیار من</a>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div class="tk"><span>🌊 Splash Canvas</span><span>🏺 سفال سه‌بعدی</span><span>🎮 اسکرچ + AI</span><span>🎤 Blob Opera</span><span>🎨 Play a Kandinsky</span><span>🖼️ پرتره زغالی</span><span>⭐ کشف کن، بساز، ذخیره کن</span><span>🌊 Splash Canvas</span><span>🏺 سفال سه‌بعدی</span><span>🎮 اسکرچ + AI</span><span>🎤 Blob Opera</span><span>🎨 Play a Kandinsky</span><span>🖼️ پرتره زغالی</span><span>⭐ کشف کن، بساز، ذخیره کن</span></div></div>
+
+<div class="layout">
+<main class="col-main">
+
+  <section class="hero" aria-label="فهرست ایستگاه‌ها">
+    <div class="strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <span class="fl f1" aria-hidden="true">🎨</span><span class="fl f2" aria-hidden="true">🎶</span><span class="fl f3" aria-hidden="true">🏺</span><span class="fl f4" aria-hidden="true">✨</span><span class="kicker">Google Arts &amp; Culture ✦ آزمایشگاه هنر دیجیتال پارسه</span>
+    <h1 class="mega">🌍 به دنیای <em>Google</em> خوش آمدی!</h1>
+    <p class="lead">اینجا با هنر، خلاقیت، فناوری و تجربه‌های جالب Google آشنا می‌شوی و خودت چیزهای جدید را امتحان می‌کنی. 🚀 قرار نیست فقط تماشا کنی؛ قرار است کشف کنی، امتحان کنی، بسازی و کارت را در دفتر دیجیتال خودت نگه داری. 🎨🤖✨</p>
+    <nav class="toc" aria-label="ایستگاه‌ها" id="toc"></nav>
+    <div class="hprog"><div class="hbar"><i id="hbarFill"></i></div><span id="hprogTxt">۰ از ۶ ایستگاه انجام شد</span></div>
+  </section>
+
+  <!-- معرفی -->
+  <section class="drawer s-intro" id="drawer-intro" data-n="0">
+    <h2 style="margin:0;font-size:inherit"><button class="drawer-head" type="button" aria-expanded="false" aria-controls="body-intro" data-toggle="drawer-intro"><span class="num">🎬</span><span class="ttl">معرفی دنیای گوگل<small>ویدئوی معرفی دوره و پروژه‌های امسال</small></span><span class="arrow" aria-hidden="true">▾</span></button></h2>
+    <div class="drawer-body" id="body-intro"><div class="inner">
+      <p class="lead">«دنیای گوگل و کارهایی را که قرار است امسال با هم انجام دهیم، ببین.»</p>
+      <div id="introSlot" class="video-slot"><div><div class="play" aria-hidden="true">▶️</div><h4 style="margin:0 0 4px;font-weight:900">ویدئوی معرفی دنیای گوگل و کارهای امسال</h4><p class="note" style="margin:0">این کادر آمادهٔ ویدئوی شماست. کافی است نام فایل را در بخش <code>INTRO_VIDEO</code> پایین فایل بنویسی.</p></div></div>
+    </div></div>
+  </section>
+
+  <h2 class="sub">✨ چیزهایی که منتظر توست</h2>
+  <div class="awaits">
+    <div class="aw" style="--tint:#dff7fa"><div class="ic">🌊</div><h4>آزمایش‌های تعاملی</h4><p>اقیانوس هوش مصنوعی، بوم نقاشی دیجیتال و موجودات سخنگو.</p></div>
+    <div class="aw" style="--tint:#fff0d9"><div class="ic">🏺</div><h4>کارگاه سه‌بعدی</h4><p>چرخ سفالگری، شکل دادن گل و پختن ظرف در کورهٔ دیجیتال.</p></div>
+    <div class="aw" style="--tint:#e1f8ec"><div class="ic">🤖</div><h4>هوش مصنوعی و بازی‌سازی</h4><p>مقایسهٔ اسکرچ و هوش مصنوعی گوگل.</p></div>
+    <div class="aw" style="--tint:#ffe4f0"><div class="ic">🎶</div><h4>صدا و موسیقی</h4><p>با آواز بلاب‌ها و رنگ‌های کاندینسکی موسیقی بساز.</p></div>
+    <div class="aw" style="--tint:#ece7f8"><div class="ic">📖</div><h4>دفتر دیجیتال</h4><p>ثبت کشف‌ها، عکس آثار و پروندهٔ رشد خودت.</p></div>
+  </div>
+
+  <!-- ۱ Splash Canvas -->
+  <section class="drawer s1" id="drawer-splash" data-n="1" data-title="Splash Canvas">
+    <h2 style="margin:0;font-size:inherit"><button class="drawer-head" type="button" aria-expanded="false" aria-controls="body-splash" data-toggle="drawer-splash"><span class="num">۱</span><span class="ttl">با موجودات دریایی نقاشی کن! 🌊<small>Splash Canvas ✦ هوش مصنوعی و موجودات سخنگو</small></span><span class="arrow" aria-hidden="true">▾</span></button></h2>
+    <div class="drawer-body" id="body-splash"><div class="inner">
+      <div class="thumb"><span>🐙🐢🪸</span></div>
+      <div class="panel p-main">
+        <h4>ورود به آزمایش رسمی Splash Canvas</h4>
+        <p>روی دکمهٔ زیر کلیک کن تا مستقیم وارد تجربهٔ اصلی گوگل آرتز بشوی:</p>
+        <a class="btn go w" href="https://artsandculture.google.com/experiment/splash-canvas/vQFCtQB7FDnYkA" target="_blank" rel="noopener" style="background:#fff;color:var(--ink)">🚀 ورود به Splash Canvas در گوگل ↗</a>
+      </div>
+      <h3 class="sub" style="margin-top:6px">🎯 مأموریت امروز تو: ساخت اثر هنری قبل از آموزش</h3>
+      <div class="bubble b-t">«در این بازی، هوش مصنوعی با تو حرف می‌زند و می‌گوید چه کارهایی می‌توانی بکنی. شاید بعضی موجودات انگلیسی صحبت کنند؛ اگر نفهمیدی، روی دکمهٔ زبان بزن یا از مربی کمک بگیر. هر موجود صدایی دارد! حتی می‌توانی با میکروفون بگویی چه موجودی دوست داری به اقیانوس اضافه شود تا هوش مصنوعی آن را بسازد!»</div>
+      <div class="helpers">
+        <button type="button" class="btn" data-lang="Splash Canvas">🌐 دکمهٔ زبان (ترجمه)</button>
+        <button type="button" class="btn" id="btnOcean">🔊 صدای موجودات</button>
+        <button type="button" class="btn" id="btnMic">🎙️ <span id="micTxt">بگو چه موجودی می‌خواهی</span></button>
+        <button type="button" class="btn" data-agent-action="splash">🤖 دستیار هوشمند</button>
+      </div>
+      <div class="bubble b-a">«ولی الان می‌خواهم بدون کمک آن‌ها، خودت اثری خلق کنی با خلاقیت خودت! یک طرح بکش، در گالری ذخیره کن و برای من بفرست.»</div>
+      <div class="bubble b-p">«سورپرایز بعدی این است که به این نوع نقاشی <strong>طراحی دیجیتال</strong> می‌گویند. در بسته‌های بعدی ویدیوهایی از بهترین هنرمندان دیجیتال برایت می‌گذارم.»</div>
+      <div class="bubble b-g">«همهٔ بازی‌ها آموزش‌های جالب دارند و هر کدام مهارتی یادت می‌دهند. فرقت با کسی که فقط بازی می‌کند این است که تو علاوه بر سرگرمی <strong>یک هنرمند دیجیتال</strong> هم هستی!»</div>
+      <div class="bubble b-t">«مأموریت تو: برای هر اثری که می‌سازی می‌توانی یک قاب مخصوص موزه و گالری انتخاب کنی. پیدا کن این قاب‌ها کجای بازی‌اند و هر کدام چه فرقی با هم دارند، و اینجا برایم بنویس.»</div>
+      <div class="disc" data-station="Splash Canvas — مأموریت قاب‌ها">
+        <h4>✍️ امروز چه کشف کردی؟</h4>
+        <textarea placeholder="من کشف کردم که قاب‌های موزه در بخش … قرار دارند و تفاوتشان این است که…"></textarea>
+        <div class="btnrow"><button type="button" class="btn go" data-save>💡 ثبت در دفتر دیجیتال من</button><button type="button" class="btn w" data-photo>📸 عکس اثرم</button></div>
+      </div>
+      <label class="donebox"><input type="checkbox" data-done="splash"> مأموریت این ایستگاه را انجام دادم ✅</label>
+      <p><button type="button" class="btn go" data-next="drawer-pottery">🏺 برو به ایستگاه دوم</button></p>
+    </div></div>
+  </section>
+
+  <!-- ۲ سفالگری -->
+  <section class="drawer s2" id="drawer-pottery" data-n="2" data-title="کارگاه سفال سه‌بعدی">
+    <h2 style="margin:0;font-size:inherit"><button class="drawer-head" type="button" aria-expanded="false" aria-controls="body-pottery" data-toggle="drawer-pottery"><span class="num">۲</span><span class="ttl">کارگاه سفال سه‌بعدی 🏺<small>3D Pottery ✦ ساخت ظروف باستانی و تاریخی</small></span><span class="arrow" aria-hidden="true">▾</span></button></h2>
+    <div class="drawer-body" id="body-pottery"><div class="inner">
+      <div class="thumb"><span>🏺🔥🧑‍🎨</span></div>
+      <div class="panel p-main">
+        <h4>«یک ظرف واقعی بساز!»</h4>
+        <p>اینجا یک تکه سفال معمولی نداری؛ دست خودت را وارد یک کارگاه سفالگری سه‌بعدی کن. شکل ظرف را خودت بساز، رنگ و طرح بده و ببین چقدر به یک ظرف تاریخی واقعی نزدیک شده‌ای.</p>
+      </div>
+      <h3 class="sub" style="margin-top:6px">🎬 ویدیوهای معرفی و آموزش</h3>
+      <div class="videos">
+        <div class="vbox"><h5>ویدیو ۱: معرفی کارگاه سفالگری</h5><video controls preload="metadata" src="بزار تو قسمت سفالگری ویدیو معرفی.mp4"></video><p class="vmiss" hidden>این ویدیو هنوز کنار فایل نیست. فایل <code>بزار تو قسمت سفالگری ویدیو معرفی.mp4</code> را کنار همین صفحه بگذار.</p><p class="note">معرفی کارگاه و شروع کار با چرخ کوزه‌گری دیجیتال.</p></div>
+        <div class="vbox"><h5>ویدیو ۲: تکنیک‌ها و نکات کوزه‌گری</h5><video controls preload="metadata" src="بزار تو سفالگری کنار ویدیو معرفی 1.mp4"></video><p class="vmiss" hidden>این ویدیو هنوز کنار فایل نیست. فایل <code>بزار تو سفالگری کنار ویدیو معرفی 1.mp4</code> را کنار همین صفحه بگذار.</p><p class="note">شکل‌دهی لبه‌ها، اضافه کردن دسته و پختن در کوره.</p></div>
+      </div>
+      <p style="text-align:center"><a class="btn go" href="https://artsandculture.google.com/experiment/3d-pottery/nwHg1D0riJ1ltA" target="_blank" rel="noopener">🏺 شروع سفالگری در Google Arts &amp; Culture ↗</a> <button type="button" class="btn w" data-lang="3D Pottery">🌐 کلمه‌ها</button></p>
+      <div class="bubble b-a"><b>🕵️ مأموریت امروز تو:</b> امروز تو یک «باستان‌شناسِ هنرمند» هستی! یک ظرف بساز که به نظرت متعلق به یک تمدن قدیمی باشد. بعد فکر کن: اگر این ظرف هزار سال بعد پیدا شود، مردم از شکل و نقاشی‌هایش چه چیزی دربارهٔ تو می‌فهمند؟ 🏺🔎</div>
+      <div class="disc" data-station="کارگاه سفالگری سه‌بعدی">
+        <h4>🔎 امروز در کارگاه سفالگری چه کشف کردی؟</h4>
+        <p class="note" style="margin:0">• ساختن کدام قسمت ظرف سخت‌تر بود؟ • اگر دوباره بسازی چه چیزی را عوض می‌کنی؟ • اگر ظرفت اسم داشت، چه اسمی می‌گذاشتی؟</p>
+        <textarea placeholder="پاسخ و کشف سفالگری خودت را اینجا بنویس…"></textarea>
+        <div class="btnrow"><button type="button" class="btn go" data-save>💡 ثبت در دفتر دیجیتال من</button><button type="button" class="btn w" data-photo>📸 عکس ظرفم</button></div>
+      </div>
+      <label class="donebox"><input type="checkbox" data-done="pottery"> مأموریت این ایستگاه را انجام دادم ✅</label>
+      <p><button type="button" class="btn go" data-next="drawer-scratch-ai">🎮 برو به ایستگاه سوم</button></p>
+    </div></div>
+  </section>
+
+  <!-- ۳ اسکرچ و AI -->
+  <section class="drawer s3" id="drawer-scratch-ai" data-n="3" data-title="بازی‌سازی، اسکرچ و هوش مصنوعی">
+    <h2 style="margin:0;font-size:inherit"><button class="drawer-head" type="button" aria-expanded="false" aria-controls="body-scratch-ai" data-toggle="drawer-scratch-ai"><span class="num">۳</span><span class="ttl">ایستگاه ویژه ✦ بازی‌سازی، اسکرچ و هوش مصنوعی 🎮<small>مقایسهٔ اسکرچ و هوش مصنوعی گوگل در ساخت بازی</small></span><span class="arrow" aria-hidden="true">▾</span></button></h2>
+    <div class="drawer-body" id="body-scratch-ai"><div class="inner">
+      <div class="thumb"><span>🐱🤖🎮</span></div>
+      <div class="panel p-main"><p class="lead" style="margin:0">«قبل از اینکه با هوش مصنوعی آشنا بشی، در اسکرچ کدنویسی می‌کردی و بازی می‌ساختی؛ اما با ابزارهای جدید هوش مصنوعی گوگل می‌توانی کاراکترهایی بسازی که خودشان فکر کنند، حرکت کنند و صحبت کنند! امروز می‌بینیم هنر، کد و هوش مصنوعی چطور دست به دست هم می‌دهند.»</p></div>
+      <div class="cmp">
+        <div class="old"><h5>🐱 بازی‌سازی با اسکرچ سنتی</h5><ul><li>چیدن بلوک‌های حرکتی و شرطی با دست</li><li>حرکت کاراکتر فقط بر اساس مسیر از پیش تعیین‌شده</li><li>کاراکتر فقط پیام‌های نوشته‌شده را تکرار می‌کند</li><li>زمان زیاد برای کدنویسی دستی جزئیات</li></ul></div>
+        <div class="new"><h5>🤖 بازی‌سازی با هوش مصنوعی گوگل</h5><ul><li>کاراکترها با دیدن دست و چهرهٔ بازیکن واکنش هوشمند نشان می‌دهند!</li><li>هوش مصنوعی متن و صدای گفت‌وگوی کاراکتر را در لحظه می‌سازد</li><li>نقاشی‌های دستی تو جان می‌گیرند و متحرک می‌شوند</li><li>بازی‌هایی جذاب‌تر و نوآورانه‌تر!</li></ul></div>
+      </div>
+      <div class="disc" data-station="ایدهٔ بازی با اسکرچ و هوش مصنوعی">
+        <h4>💡 ایدهٔ بازی هوشمند تو چیست؟</h4>
+        <textarea placeholder="اگر بازی بسازی که هوش مصنوعی در آن حضور دارد، چه داستانی خواهد داشت؟"></textarea>
+        <div class="btnrow"><button type="button" class="btn go" data-save>💡 ثبت ایدهٔ بازی در دفتر من</button><button type="button" class="btn w" data-photo>📸 طرح بازی‌ام</button></div>
+      </div>
+      <label class="donebox"><input type="checkbox" data-done="scratch"> مأموریت این ایستگاه را انجام دادم ✅</label>
+      <p><button type="button" class="btn go" data-next="drawer-blob">🎶 برو به ایستگاه چهارم</button></p>
+    </div></div>
+  </section>
+
+  <!-- ۴ Blob Opera -->
+  <section class="drawer s4" id="drawer-blob" data-n="4" data-title="Blob Opera">
+    <h2 style="margin:0;font-size:inherit"><button class="drawer-head" type="button" aria-expanded="false" aria-controls="body-blob" data-toggle="drawer-blob"><span class="num">۴</span><span class="ttl">اپرای بلاب‌ها! آواز بخوان 🎤<small>Blob Opera ✦ چهار صدا با کمک یادگیری ماشین</small></span><span class="arrow" aria-hidden="true">▾</span></button></h2>
+    <div class="drawer-body" id="body-blob"><div class="inner">
+      <div class="thumb"><div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span class="rib">NEW ⭐</span></div>
+      <div class="panel p-main">
+        <h4>🎶 بدون هیچ مهارت آوازخوانی، اپرا بخوان!</h4>
+        <p>چهار موجود رنگی ژله‌ای هستند که مثل خواننده‌های اپرا آواز می‌خوانند. تو آن‌ها را با موس یا انگشتت می‌کشی و آن‌ها با هم هماهنگ می‌شوند. این آزمایش را هنرمندی به نام David Li با Google Arts &amp; Culture ساخته است. صدایی که می‌شنوی از یک مدل یادگیری ماشین است که با صدای چهار خوانندهٔ اپرا آموزش دیده.</p>
+        <a class="btn go" href="https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw" target="_blank" rel="noopener" style="background:#fff;color:var(--ink)">🎤 ورود به Blob Opera ↗</a>
+        <button type="button" class="btn w" data-lang="Blob Opera">🌐 کلمه‌ها</button>
+        <p class="note" style="color:#fff">💻 روی کامپیوتر بهتر کار می‌کند؛ روی گوشی‌های قدیمی ممکن است کند باشد. با بلندگو یا هدفون امتحان کن.</p>
+      </div>
+      <h3 class="sub" style="margin-top:6px">🪜 قدم‌به‌قدم</h3>
+      <ol class="steps">
+        <li>وارد بازی شو و دکمهٔ شروع را بزن.</li>
+        <li>یکی از بلاب‌ها را بکش؛ بالا و پایین بردن، زیر و بمی صدا را عوض می‌کند. به چپ و راست هم ببر و ببین حالت صدا چه می‌شود.</li>
+        <li>هر چهار بلاب را با هم بکش تا یک هماهنگی (harmony) بسازی.</li>
+        <li>اگر دکمهٔ ضبط (record) را دیدی، آوازت را ضبط کن و برای خانواده بگذار.</li>
+      </ol>
+      <div class="bubble b-t">🎯 <b>مأموریت تو:</b> یک «آهنگ ۱۰ ثانیه‌ای» بساز که حس شادی بدهد، و بعد یکی که حس آرامش بدهد. فرقشان در چه بود؟ بلاب‌ها را بالاتر بردی یا پایین‌تر؟ تند یا آرام؟</div>
+      <div class="chips"><div class="chip c-a">🎼 سوپرانو = صدای بسیار زیر</div><div class="chip c-b">🎵 تنور = صدای مردانهٔ زیر</div><div class="chip c-c">🎶 بَس = صدای بم</div><div class="chip c-d">🎤 اپرا = آواز بدون میکروفون روی صحنه</div></div>
+      <div class="disc" data-station="Blob Opera — آهنگ من">
+        <h4>✍️ آهنگت چه حسی داشت؟</h4>
+        <textarea placeholder="آهنگ شادم این‌طور بود… و آهنگ آرامم این‌طور…"></textarea>
+        <div class="btnrow"><button type="button" class="btn go" data-save>💡 ثبت در دفتر دیجیتال من</button><button type="button" class="btn w" data-photo>📸 عکس از صفحه‌ام</button></div>
+      </div>
+      <label class="donebox"><input type="checkbox" data-done="blob"> مأموریت این ایستگاه را انجام دادم ✅</label>
+      <p><button type="button" class="btn go" data-next="drawer-kandinsky">🎨 برو به ایستگاه پنجم</button></p>
+    </div></div>
+  </section>
+
+  <!-- ۵ Kandinsky -->
+  <section class="drawer s5" id="drawer-kandinsky" data-n="5" data-title="Play a Kandinsky">
+    <h2 style="margin:0;font-size:inherit"><button class="drawer-head" type="button" aria-expanded="false" aria-controls="body-kandinsky" data-toggle="drawer-kandinsky"><span class="num">۵</span><span class="ttl">نقاشی را بنواز! رنگ‌ها را بشنو 🎨<small>Play a Kandinsky ✦ هنر، موسیقی و هوش مصنوعی</small></span><span class="arrow" aria-hidden="true">▾</span></button></h2>
+    <div class="drawer-body" id="body-kandinsky"><div class="inner">
+      <div class="thumb"><div class="kand" aria-hidden="true"><i></i><i></i><i></i></div><span class="rib">NEW ⭐</span></div>
+      <div class="panel p-main">
+        <h4>👂 آیا می‌شود رنگ را شنید؟</h4>
+        <p>واسیلی کاندینسکی، نقاش بزرگ، وقتی موسیقی می‌شنید رنگ می‌دید و وقتی نقاشی می‌کرد صدا می‌شنید! به این حالت می‌گویند <b>هم‌حسی (Synesthesia)</b>. در این آزمایش، نقاشی «زرد-قرمز-آبی» (۱۹۲۵) را مثل یک ساز می‌نوازی. صداها را هنرمندان صدا با کمک یک مدل هوش مصنوعی گوگل ساخته‌اند، با همکاری مرکز پمپیدو.</p>
+        <a class="btn go" href="https://artsandculture.google.com/experiment/play-a-kandinsky/sgF5ivv105ukhA" target="_blank" rel="noopener">🎨 ورود به Play a Kandinsky ↗</a>
+        <button type="button" class="btn w" data-lang="Play a Kandinsky">🌐 کلمه‌ها</button>
+      </div>
+      <h3 class="sub" style="margin-top:6px">🪜 قدم‌به‌قدم</h3>
+      <ol class="steps">
+        <li>وارد شو. اگر مقدمه انگلیسی بود، دکمه یا بخش «Try» (امتحان کن) را بزن تا مستقیم بروی سراغ نواختن.</li>
+        <li>روی شکل‌ها و رنگ‌های مختلف نقاشی بزن یا آن‌ها را بکش و بشنو.</li>
+        <li>دایره، مثلث و خط‌ها هر کدام چه صدایی دارند؟ تنهایی و با هم امتحان کن.</li>
+      </ol>
+      <div class="bubble b-t">🎯 <b>مأموریت تو:</b> پیدا کن کدام شکل صدای <i>نرم</i> و کدام صدای <i>تیز</i> دارد. بعد روی کاغذ «یک آهنگ را نقاشی کن»: با دایره و مثلث و خط، شادی را بکش و بعد ترس را. 🖍️</div>
+      <div class="chips"><div class="chip c-d">🟡 دایره</div><div class="chip c-a">🔺 مثلث</div><div class="chip c-b">➖ خط</div><div class="chip c-c">🌈 رنگ = صدا؟</div></div>
+      <div class="disc" data-station="Play a Kandinsky — شکل و صدا">
+        <h4>✍️ کدام شکل چه صدایی داشت؟</h4>
+        <textarea placeholder="دایره صدای … داشت، مثلث صدای … ، و رنگ قرمز مرا یاد … انداخت."></textarea>
+        <div class="btnrow"><button type="button" class="btn go" data-save>💡 ثبت در دفتر دیجیتال من</button><button type="button" class="btn w" data-photo>📸 عکس نقاشی آهنگم</button></div>
+      </div>
+      <label class="donebox"><input type="checkbox" data-done="kandinsky"> مأموریت این ایستگاه را انجام دادم ✅</label>
+      <p><button type="button" class="btn go" data-next="drawer-portrait">🖼️ برو به ایستگاه آخر</button></p>
+    </div></div>
+  </section>
+
+  <!-- ۶ پرتره -->
+  <section class="drawer s6" id="drawer-portrait" data-n="6" data-title="A National Portrait">
+    <h2 style="margin:0;font-size:inherit"><button class="drawer-head" type="button" aria-expanded="false" aria-controls="body-portrait" data-toggle="drawer-portrait"><span class="num">۶</span><span class="ttl">ایستگاه آخر ✦ پرتره‌ای از خودت بکش! 🖼️<small>A National Portrait ✦ Es Devlin &amp; National Portrait Gallery</small></span><span class="arrow" aria-hidden="true">▾</span></button></h2>
+    <div class="drawer-body" id="body-portrait"><div class="inner">
+      <div class="thumb"><span>🖼️✏️🧑‍🎨</span></div>
+      <div class="panel p-main">
+        <h4>✏️ پرتره یعنی چه؟</h4>
+        <p><b>پرتره (Portrait)</b> نقاشی یا عکسی است که چهرهٔ یک آدم را نشان می‌دهد. هنرمند بزرگ Es Devlin با Google Arts &amp; Culture پروژه‌ای ساخته به نام «A National Portrait» برای گالری ملی پرتره (National Portrait Gallery) در بریتانیا. در آن، یک عکس سلفی با هوش مصنوعی به یک پرتره متحرک با <b>زغال و گچ</b> تبدیل می‌شود و کنار پرتره‌های دیگران یک پرتره بزرگ و همیشه در حال تغییر می‌سازد.</p>
+        <a class="btn go" href="https://artsandculture.google.com/experiment/es-devlin-s-a-national-portrait-for-the-national-portrait-gallery/ygE9-jFF-uKiMQ" target="_blank" rel="noopener">👀 دیدن پروژه در گوگل آرتز ↗</a>
+        <button type="button" class="btn w" data-lang="A National Portrait">🌐 کلمه‌ها</button>
+      </div>
+      <div class="bubble b-a">🔒 <b>نکتهٔ امنیت (خیلی مهم):</b> شرکت در این پروژه یعنی فرستادن عکس چهره به یک نمایش عمومی در گالری و طبق اعلام گوگل مخصوص بزرگ‌سالان ۱۸ سال به بالا در بریتانیاست. پس <b>خودت عکس چهره‌ات را آنجا نفرست</b> و اگر بزرگ‌ترها خواستند ببینند، با خودشان صفحه را باز کنید. ما اینجا از این پروژه ایده می‌گیریم و خودمان پرتره می‌کشیم!</div>
+      <h3 class="sub" style="margin-top:6px">🖍️ کارگاه ما: پرتره زغالی از خودت</h3>
+      <ol class="steps">
+        <li>جلوی آینه بنشین یا یک عکس خودت را کنار دستت بگذار. به نور و سایه نگاه کن: کجا تاریک‌تر است؟</li>
+        <li>با مداد نرم یا زغال (و اگر داشتی گچ سفید) شکل کلی صورت را بکش؛ اول بیضی، بعد چشم‌ها، بینی و دهان.</li>
+        <li>سایه‌ها را با انگشت یا پنبه نرم کن و جاهای روشن را با پاک‌کن یا گچ سفید بساز.</li>
+        <li>پرتره‌ات را با یک اسم و یک قاب (کادر کاغذی) به‌صورت یک اثر موزه‌ای معرفی کن.</li>
+        <li>از اثرت عکس بگیر و در دفتر دیجیتال ذخیره کن. (فقط از نقاشی‌ات، نه از صورتت!)</li>
+      </ol>
+      <div class="chips"><div class="chip c-e">🖼️ Portrait = پرتره</div><div class="chip c-d">⚫ Charcoal = زغال</div><div class="chip c-b">⚪ Chalk = گچ</div><div class="chip c-c">🏛️ Gallery = گالری</div><div class="chip c-a">🪞 Self-portrait = پرتره از خود</div></div>
+      <div class="bubble b-t">🎯 <b>مأموریت تو:</b> فکر کن اگر پرتره‌ات در موزه آویزان بود، زیر آن چه می‌نوشتند؟ یک «برچسب موزه» برای اثرت بنویس: اسم اثر، اسم هنرمند (خودت!) و یک جمله دربارهٔ اینکه چه حسی داری.</div>
+      <div class="disc" data-station="پرتره زغالی من">
+        <h4>✍️ برچسب موزه‌ٔ پرتره‌ام</h4>
+        <textarea placeholder="اسم اثر: … | هنرمند: … | توضیح: این پرتره…"></textarea>
+        <div class="btnrow"><button type="button" class="btn go" data-save>💡 ثبت در دفتر دیجیتال من</button><button type="button" class="btn w" data-photo>📸 عکس نقاشی‌ام</button></div>
+      </div>
+      <label class="donebox"><input type="checkbox" data-done="portrait"> مأموریت این ایستگاه را انجام دادم ✅</label>
+      <p><button type="button" class="btn go" data-next="my-gallery">⭐ برو به دفتر دیجیتال من</button></p>
+    </div></div>
+  </section>
+
+  <section class="gallery" id="my-gallery">
+    <span class="kicker">📖 دفتر دیجیتال من ← کشف‌های من</span>
+    <h2 class="mega" style="font-size:1.8rem">⭐ کشف‌ها و گالری آثار من</h2>
+    <p class="note">کشف‌ها و عکس آثاری که می‌سازی اینجا ثبت می‌شوند و روی همین دستگاه می‌مانند.</p>
+    <div class="gal-grid" id="galGrid" aria-live="polite"></div>
+  </section>
+
+  <section style="margin-top:30px;text-align:center">
+    <div class="flow"><span>🌍 کشف</span>←<span>🎨 تجربه</span>←<span>🧪 امتحان</span>←<span>💡 ایده</span>←<span>🖼️ ساختن</span>←<span>⭐ ذخیره</span></div>
+    <p class="note">قرار نیست همه چیز را یکباره بلد باشی. اول امتحان کن، بعد سؤال بپرس، بعد چیزهای جدید بساز. 🚀</p>
+  </section>
+
+  <section class="dl">
+    <div><h3>📥 دانلود فایل کامل پروژه: parseh-kids.html</h3><p>همهٔ صفحه در یک فایل مستقل؛ با دابل‌کلیک بدون اینترنت اجرا می‌شود. (ویدیوها و فونت کنار فایل لازم‌اند.)</p></div>
+    <button type="button" class="btn gr" id="btnDl">📥 دانلود parseh-kids.html</button>
+  </section>
+</main>
+
+<aside class="col-agent">
+  <section class="agent" id="agent-window" aria-label="دستیار من">
+    <div class="agent-head">
+      <span class="avatar">🤖</span>
+      <div><h2>🤖 دستیار من</h2><p>همراه تو در دنیای Google و هنر دیجیتال</p></div>
+      <span class="status connecting" id="agent-status"><i></i><b>…</b></span>
+    </div>
+    <div class="agent-msgs" id="agent-messages" aria-live="polite"></div>
+    <div class="agent-quick">
+      <button data-agent-action="help">🤖 کمک</button><button data-agent-action="next-step">🪜 قدم بعدی</button><button data-agent-action="words">🌐 کلمه‌ها</button><button data-agent-action="safety">🔒 امنیت</button>
+    </div>
+    <div class="agent-input">
+      <button class="mic" id="agent-mic" title="پیام صوتی" aria-label="میکروفون">🎤</button>
+      <input id="agent-input" type="text" placeholder="پیامت را بنویس…" autocomplete="off" maxlength="500">
+      <button class="send" id="agent-send" aria-label="ارسال">➤</button>
+    </div>
+  </section>
+</aside>
+</div>
+
+<footer>ساخته‌شده با 💛 برای Parseh Kids</footer>
+
+<dialog id="langDlg" aria-labelledby="langT">
+  <div class="dg-h"><h3 id="langT">🌍 واژه‌نامهٔ ساده‌ساز زبان</h3><button type="button" id="langX" aria-label="بستن">✕</button></div>
+  <div class="dg-b"><p class="note" style="margin-top:0">کلمه‌های انگلیسی ایستگاه‌ها. روی 🔊 بزن تا تلفظش را بشنوی.</p><div id="glBody"></div></div>
+</dialog>
+<input type="file" id="photoIn" accept="image/*" hidden>
+
+<script>
+/* ===== Parseh Agent window — shared by every Parseh Kids package =====
+   Works offline with a built-in helper (cfg.reply). To connect a real AI later:
+   1) ParsehAgent.setHandler(async ({message,history}) => 'reply')
+   2) ParsehAgent.config.endpoint = 'https://your-backend/agent'   // POST {message,history} => {reply}
+   3) window.addEventListener('parseh:agent-message', e => ...)
+   Never put an API key inside the HTML. */
+window.ParsehAgent={
+  config:{endpoint:null,timeoutMs:30000},
+  handler:null,history:[],els:{},local:true,cfg:{},
+  init(cfg){
+    this.cfg=cfg||{};
+    const g=id=>document.getElementById(id);
+    this.els={msgs:g('agent-messages'),input:g('agent-input'),send:g('agent-send'),status:g('agent-status'),mic:g('agent-mic')};
+    this.handler=async o=>this.cfg.reply?this.cfg.reply(o.message):'';
+    this.setStatus(true);
+    this.sys(this.cfg.hello||'');
+    this.els.send.addEventListener('click',()=>this.submit());
+    this.els.input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();this.submit();}});
+    document.querySelectorAll('[data-agent-action]').forEach(b=>b.addEventListener('click',()=>this.quick(b.dataset.agentAction)));
+    this.initMic();
+  },
+  setStatus(on){const s=this.els.status;s.className='status '+(on?'online':'connecting');s.querySelector('b').textContent=on?(this.local?(this.cfg.ready||'آماده'):(this.cfg.connected||'متصل')):'…';},
+  add(cls,text){const d=document.createElement('div');d.className='msg '+cls;d.textContent=text;this.els.msgs.append(d);this.els.msgs.scrollTop=this.els.msgs.scrollHeight;return d;},
+  sys(t){if(t)this.add('sys',t);},
+  say(t){this.add('bot',t);},
+  setHandler(fn){this.handler=fn;this.local=false;this.setStatus(true);},
+  submit(){const t=this.els.input.value.trim();if(!t)return;this.els.input.value='';this.send(t);},
+  quick(action){
+    const q=(this.cfg.quick||{})[action];
+    const w=document.getElementById('agent-window');if(w)w.scrollIntoView({behavior:'smooth',block:'center'});
+    if(typeof q==='function')this.send(q());else if(q)this.send(q);
+  },
+  async send(text){
+    this.add('user',text);
+    window.dispatchEvent(new CustomEvent('parseh:agent-message',{detail:{message:text}}));
+    await this.ask(text);
+  },
+  async ask(text){
+    const wait=this.add('sys','…');
+    try{
+      let reply;
+      if(!this.config.endpoint)reply=await this.handler({message:text,history:this.history.slice()});
+      else{
+        const c=new AbortController(),tm=setTimeout(()=>c.abort(),this.config.timeoutMs);
+        const r=await fetch(this.config.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text,history:this.history}),signal:c.signal});
+        clearTimeout(tm);if(!r.ok)throw new Error(r.status);reply=(await r.json()).reply;
+      }
+      wait.remove();this.history.push({role:'user',text},{role:'agent',text:reply});this.add('bot',reply);
+    }catch(e){wait.remove();this.sys(this.cfg.fail||'⚠️');}
+  },
+  initMic(){
+    const SR=window.SpeechRecognition||window.webkitSpeechRecognition,m=this.els.mic;
+    if(!SR){m.disabled=true;m.title='—';return;}
+    let rec=null;
+    m.addEventListener('click',()=>{
+      if(rec){rec.stop();return;}
+      rec=new SR();rec.lang=(this.cfg.micLang&&this.cfg.micLang())||'fa-IR';rec.interimResults=false;
+      rec.onresult=e=>{this.els.input.value=e.results[0][0].transcript;};
+      rec.onend=()=>{rec=null;m.classList.remove('rec');};rec.onerror=()=>{rec=null;m.classList.remove('rec');};
+      m.classList.add('rec');try{rec.start();}catch(e){rec=null;m.classList.remove('rec');}
+    });
+  }
+};
+
+'use strict';
+/* ====== تنظیمات ساده برای صاحب بسته ======
+   ویدئوی معرفی: نام فایل mp4 کنار این صفحه یا یک لینک مستقیم؛ مثلاً 'intro.mp4'. خالی = کادر آماده */
+const INTRO_VIDEO = '';
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const FAD='۰۱۲۳۴۵۶۷۸۹',fa=n=>String(n).replace(/\d/g,d=>FAD[d]);
+const sget=(k,d)=>{try{const v=localStorage.getItem('pgw-'+k);return v?JSON.parse(v):d}catch(e){return d}};
+const sset=(k,v)=>{try{localStorage.setItem('pgw-'+k,JSON.stringify(v));return true}catch(e){return false}};
+function toast(t){const e=document.createElement('div');e.className='toast';e.setAttribute('role','status');e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),2600)}
+
+/* ---------- stations ---------- */
+const ST=[
+ {id:'drawer-splash',k:'splash',n:'۱',t:'Splash Canvas',tint:'#dff7fa'},
+ {id:'drawer-pottery',k:'pottery',n:'۲',t:'سفال سه‌بعدی',tint:'#fff0d9'},
+ {id:'drawer-scratch-ai',k:'scratch',n:'۳',t:'اسکرچ و AI',tint:'#e1f8ec'},
+ {id:'drawer-blob',k:'blob',n:'۴',t:'Blob Opera',tint:'#ffe4f0'},
+ {id:'drawer-kandinsky',k:'kandinsky',n:'۵',t:'Play a Kandinsky',tint:'#fff8d1'},
+ {id:'drawer-portrait',k:'portrait',n:'۶',t:'پرتره',tint:'#ece7f8'}];
+let done=sget('done',[]);
+$('#toc').innerHTML=ST.map(s=>`<button type="button" class="toc-i" data-go="${s.id}" style="--tint:${s.tint}"><b>${s.n}</b><span>${s.t}</span></button>`).join('');
+
+function setDrawer(id,open){
+  const d=document.getElementById(id);if(!d)return;
+  d.classList.toggle('open',open);
+  const b=d.querySelector('.drawer-head');if(b)b.setAttribute('aria-expanded',open);
+}
+function goDrawer(id){
+  if(id==='my-gallery'){document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});return}
+  $$('.drawer').forEach(d=>setDrawer(d.id,d.id===id));
+  setTimeout(()=>document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'}),120);
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-toggle]');if(t){const id=t.dataset.toggle;setDrawer(id,!document.getElementById(id).classList.contains('open'));return}
+  const g=e.target.closest('[data-go],[data-next]');if(g){goDrawer(g.dataset.go||g.dataset.next);return}
+});
+function confetti(){const e=['🎉','⭐','🎨','🎶','✨','🏺','💛'];for(let i=0;i<26;i++){const n=document.createElement('span');n.className='cf';n.textContent=e[i%e.length];n.style.left=Math.random()*100+'vw';n.style.animationDelay=(Math.random()*.5)+'s';document.body.appendChild(n);setTimeout(()=>n.remove(),2600)}}
+function renderProg(){
+  $$('[data-done]').forEach(c=>c.checked=done.includes(c.dataset.done));
+  $$('.toc-i').forEach((b,i)=>b.classList.toggle('done',done.includes(ST[i].k)));
+  $('#hbarFill').style.width=(done.length/ST.length*100)+'%';
+  $('#hprogTxt').textContent=fa(done.length)+' از ۶ ایستگاه انجام شد';
+}
+$$('[data-done]').forEach(c=>c.addEventListener('change',()=>{
+  const k=c.dataset.done;done=done.filter(x=>x!==k);if(c.checked)done.push(k);sset('done',done);renderProg();
+  if(c.checked){confetti();toast('⭐ آفرین! یک ایستگاه دیگر انجام شد.');if(done.length===ST.length)botSay('🎉 هر شش ایستگاه را انجام دادی! تو یک هنرمند دیجیتال واقعی هستی. حالا دفتر دیجیتالت را مرور کن و بهترین اثرت را به خانواده نشان بده!')}
+}));
+
+/* ---------- intro video ---------- */
+if(INTRO_VIDEO){
+  const s=$('#introSlot');s.className='';
+  if(/youtube\.com\/embed\//.test(INTRO_VIDEO)){s.innerHTML='<div style="position:relative;padding-bottom:56.25%;height:0"><iframe src="'+INTRO_VIDEO+'" title="ویدئوی معرفی" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:3px solid #1d1b3a;border-radius:18px"></iframe></div>'}
+  else{const v=document.createElement('video');v.controls=true;v.preload='metadata';v.src=INTRO_VIDEO;v.style.cssText='width:100%;border:3px solid #1d1b3a;border-radius:18px;background:#000';s.innerHTML='';s.appendChild(v)}
+}
+$$('.vbox video').forEach(v=>v.addEventListener('error',()=>{v.hidden=true;const m=v.parentElement.querySelector('.vmiss');if(m)m.hidden=false}));
+
+/* ---------- notebook (discoveries) ---------- */
+let notes=sget('notes',[]),pending=null;
+function renderNotes(){
+  const g=$('#galGrid');g.innerHTML='';
+  if(!notes.length){g.innerHTML='<div class="empty"><div style="font-size:2.4rem">📁</div><h4 style="margin:4px 0">صفحه آمادهٔ شروع ماجراجویی توست!</h4><p class="note" style="margin:0">وارد یکی از ایستگاه‌ها شو، کشف کن و دکمهٔ «ثبت در دفتر دیجیتال» را بزن تا اینجا نمایش داده شود.</p></div>';return}
+  notes.forEach(n=>{
+    const d=document.createElement('div');d.className='gi';
+    const st=ST.find(s=>s.t&&n.k===s.k);if(st)d.style.setProperty('--tint',st.tint);
+    if(n.img){const im=document.createElement('img');im.src=n.img;im.alt='عکس اثر: '+n.station;d.appendChild(im)}
+    const t=document.createElement('div');t.className='gt';
+    const b=document.createElement('b');b.textContent='📖 '+n.station+' · '+n.date;t.appendChild(b);
+    if(n.text){const p=document.createElement('div');p.textContent='«'+n.text+'»';t.appendChild(p)}
+    d.appendChild(t);
+    const x=document.createElement('button');x.type='button';x.className='del';x.textContent='✕';x.setAttribute('aria-label','حذف');
+    x.onclick=()=>{notes=notes.filter(y=>y!==n);sset('notes',notes);renderNotes()};d.appendChild(x);g.appendChild(d);
+  });
+}
+function addNote(n){notes.unshift(n);if(!sset('notes',notes)){notes.shift();toast('جای ذخیره‌سازی پر است؛ یک مورد قدیمی را پاک کن');return false}renderNotes();return true}
+const today=()=>new Date().toLocaleDateString('fa-IR');
+$$('.disc').forEach(box=>{
+  const key=(ST.find(s=>box.closest('#'+s.id))||{}).k;
+  $('[data-save]',box).onclick=()=>{
+    const ta=$('textarea',box),v=ta.value.trim();
+    if(!v&&!box._img){toast('⚠️ اول کشفت را بنویس یا از اثرت عکس بگیر.');ta.focus();return}
+    if(addNote({station:box.dataset.station,k:key,text:v,img:box._img||'',date:today()})){ta.value='';box._img='';toast('📖 آفرین! کشف تو در دفتر دیجیتال من ثبت شد.')}
+  };
+  $('[data-photo]',box).onclick=()=>{pending=box;$('#photoIn').click()};
+});
+$('#photoIn').onchange=e=>{
+  const f=e.target.files[0];e.target.value='';if(!f||!pending)return;const box=pending;
+  const u=URL.createObjectURL(f),im=new Image();
+  im.onload=()=>{const k=Math.min(1,520/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);box._img=c.toDataURL('image/jpeg',.72);toast('📸 عکس آماده است؛ حالا «ثبت در دفتر» را بزن.')};
+  im.onerror=()=>toast('این عکس باز نشد');im.src=u;
+};
+
+/* ---------- glossary dialog ---------- */
+const GL=[
+ ['Splash Canvas','#12b5cb',[['Coral','مرجان'],['Octopus','اختاپوس'],['Squid','ماهی مرکب'],['Turtle','لاک‌پشت'],['Deep Ocean','اقیانوس عمیق'],['Frame','قاب'],['Canvas','بوم نقاشی'],['Brush','قلم‌مو'],['Creature','موجود']]],
+ ['3D Pottery','#ffc933',[['Pottery','سفالگری'],['Clay','گل رس'],['Kiln','کوره'],['Handle','دسته'],['Wheel','چرخ'],['Ancient','باستانی'],['Vase','گلدان']]],
+ ['Blob Opera','#ff4f8b',[['Blob','موجود ژله‌ای'],['Opera','اپرا'],['Pitch','زیر و بمی صدا'],['Soprano','سوپرانو'],['Tenor','تنور'],['Bass','بَس (صدای بم)'],['Harmony','هماهنگی'],['Record','ضبط']]],
+ ['Play a Kandinsky','#f43f5e',[['Synesthesia','هم‌حسی'],['Abstract','انتزاعی'],['Shape','شکل'],['Color','رنگ'],['Instrument','ساز'],['Try','امتحان کن']]],
+ ['A National Portrait','#9a88f4',[['Portrait','پرتره'],['Self-portrait','پرتره از خود'],['Charcoal','زغال'],['Chalk','گچ'],['Gallery','گالری'],['Museum','موزه'],['Artist','هنرمند']]]];
+function buildGl(){
+  $('#glBody').innerHTML=GL.map(g=>`<div class="gl-g" style="background:${g[1]}">${g[0]}</div><div class="gl">${g[2].map(w=>`<div><b>${w[0]}</b><span>${w[1]}</span><button type="button" data-say="${w[0]}" aria-label="تلفظ ${w[0]}">🔊</button></div>`).join('')}</div>`).join('');
+}
+buildGl();
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+$('#glBody').addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say)});
+function openLang(){const d=$('#langDlg');if(d.showModal)d.showModal();else d.setAttribute('open','')}
+$('#btnLang').onclick=openLang;$('#langX').onclick=()=>$('#langDlg').close();
+$('#langDlg').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lang]');if(b){openLang();botSay('🌐 واژه‌نامهٔ «'+b.dataset.lang+'» را باز کردم. هر کلمه را با 🔊 گوش بده!')}});
+
+/* ---------- ocean sounds + mic ---------- */
+function playOcean(){
+  try{
+    const C=window.AudioContext||window.webkitAudioContext,ctx=new C(),notes=[330,440,523,392].sort(()=>Math.random()-.5).slice(0,3);
+    notes.forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime+i*.28;
+      o.type='sine';o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*1.6,t+.25);
+      g.gain.setValueAtTime(.22,t);g.gain.exponentialRampToValueAtTime(.01,t+.26);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.27)});
+    setTimeout(()=>ctx.close(),1500);toast('🔊 صدای موجودات اقیانوس! 🐬🌊');
+  }catch(e){toast('🔊 این مرورگر صدا را پخش نکرد.')}
+}
+$('#btnOcean').onclick=playOcean;
+let rec=null;
+$('#btnMic').onclick=()=>{
+  const btn=$('#btnMic'),txt=$('#micTxt'),SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){toast('🎙️ این مرورگر تشخیص صدا ندارد؛ آرزوی خودت را تایپ کن.');return}
+  if(rec){try{rec.stop()}catch(e){}return}
+  rec=new SR();rec.lang='fa-IR';rec.interimResults=false;
+  rec.onresult=ev=>{const s=ev.results[0][0].transcript;const ta=$('#drawer-splash .disc textarea');ta.value=(ta.value?ta.value+' ':'')+s;toast('🎙️ نوشتم: «'+s+'»')};
+  const end=()=>{rec=null;btn.classList.remove('rec');txt.textContent='بگو چه موجودی می‌خواهی'};
+  rec.onend=end;rec.onerror=end;btn.classList.add('rec');txt.textContent='⏹️ توقف';
+  try{rec.start();toast('🎙️ میکروفون روشن شد! بگو چه موجودی دوست داری.')}catch(e){end()}
+};
+
+/* ---------- agent (same window as every Parseh package) ---------- */
+const nrm=s=>s.replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[\u200c\u064B-\u065F]/g,' ').toLowerCase();
+function botSay(t){ParsehAgent.say(t)}
+function nextStep(){
+  const m=ST.find(s=>!done.includes(s.k));
+  return m?`🪜 قدم بعدی: ایستگاه ${m.n} (${m.t}). بنویس «ایستگاه ${m.n}» تا برایت بازش کنم.`:'🪜 همهٔ ایستگاه‌ها انجام شد! یک اثر دلخواه را دوباره بساز و به دفتر دیجیتالت اضافه کن. 🌟';
+}
+const KB=[
+ [/سلام|درود|hello|\bhi\b/,'سلام هنرمند باهوش! 🎨 من دستیار تو در دنیای Google هستم. دربارهٔ هر ایستگاه، کلمه‌های انگلیسی یا قدم بعدی بپرس.'],
+ [/امنیت|دوربین|عکس چهره|عکس خودم|سلفی|اجازه|safe/,'🔒 قانون طلایی: عکس چهره‌ات را به هیچ سایتی نفرست و دوربین را فقط با اجازهٔ بزرگ‌ترها روشن کن. در دفتر دیجیتال فقط از نقاشی‌ها و ساخته‌هایت عکس بگیر.'],
+ [/splash|اسپلش|اقیانوس|موجود|قاب|دریا/,'🌊 در Splash Canvas موجودات دریایی «قلم‌مو»ی تو هستند و نظر هم می‌دهند! مأموریت: پیدا کن قاب‌های موزه کجاست و چه فرقی دارند. اگر انگلیسی بود، 🌐 را بزن. (ایستگاه ۱)'],
+ [/سفال|کوزه|کوره|pottery|ظرف/,'🏺 در کارگاه سفال سه‌بعدی یک ظرف می‌سازی. مأموریت: ظرفی بساز که هزار سال بعد از آن بفهمند تو که بودی! (ایستگاه ۲)'],
+ [/اسکرچ|scratch|بازی.?ساز/,'🎮 در اسکرچ خودت بلوک می‌چینی؛ با هوش مصنوعی کاراکترها می‌توانند ببینند، بشنوند و حرف بزنند. ایدهٔ بازی‌ات را در ایستگاه ۳ بنویس.'],
+ [/blob|بلاب|اپرا|opera|آواز|آهنگ|موسیقی/,'🎤 Blob Opera چهار بلاب رنگی دارد که مثل خوانندگان اپرا می‌خوانند و با هم هماهنگ می‌شوند. بالا/پایین بردن زیر و بمی را عوض می‌کند. یک آهنگ شاد و یک آهنگ آرام بساز! (ایستگاه ۴)'],
+ [/کاندینسکی|kandinsky|هم.?حسی|synesthesia|رنگ|صدا/,'🎨 کاندینسکی رنگ‌ها را می‌شنید! در Play a Kandinsky نقاشی «زرد-قرمز-آبی» را مثل ساز می‌نوازی. کدام شکل صدای نرم دارد و کدام تیز؟ (ایستگاه ۵)'],
+ [/پرتره|portrait|devlin|زغال|گچ|موزه/,'🖼️ پرتره یعنی تصویر چهرهٔ یک آدم. Es Devlin با هوش مصنوعی پرتره‌های زغالی و گچی می‌سازد. ما خودمان روی کاغذ یک پرتره زغالی از خودمان می‌کشیم و برایش برچسب موزه می‌نویسیم. (ایستگاه ۶)'],
+ [/زبان|ترجمه|انگلیسی|کلمه|معنی|واژه/,'🌐 دکمهٔ «زبان را ساده کن» بالای صفحه واژه‌نامهٔ همهٔ ایستگاه‌هاست؛ با 🔊 تلفظ هر کلمه را می‌شنوی. من هم باز می‌کنمش!','__lang'],
+ [/دفتر|گالری|ثبت|ذخیره/,'📖 در پایین هر ایستگاه کادر «ثبت در دفتر دیجیتال» هست. می‌توانی متن بنویسی و عکس اثرت را هم اضافه کنی؛ همه چیز روی همین دستگاه می‌ماند.'],
+ [/کمک|راهنما|چکار|چه کار|چی کار|help/,'می‌توانم کمک کنم دربارهٔ:\n• هر ایستگاه و مأموریتش\n• کلمه‌های انگلیسی\n• امنیت و اجازه از بزرگ‌ترها\n• دفتر دیجیتال\n• قدم بعدی'],
+ [/اول.*(کدام|کجا)|کدام.*اول|کجا.*شروع|شروع/,'پیشنهاد من: اول ایستگاه ۱ (Splash Canvas)، بعد سفال، بعد دو ایستگاه صدا و رنگ، و آخر پرتره. 🚀'],
+];
+function localReply(q){
+  const t=nrm(q);
+  const m=t.match(/ایستگاه\s*([۱-۶1-6])|([۱-۶1-6])\s*ایستگاه/);
+  if(m){const ch=m[1]||m[2];const n='۱۲۳۴۵۶'.indexOf(ch);const i=n>=0?n:(+ch-1);goDrawer(ST[i].id);return 'باشه! ایستگاه '+ST[i].n+' را باز کردم. ✨'}
+  if(/قدم بعد|بعدش|بعد چی/.test(t))return nextStep();
+  for(const k of KB)if(k[0].test(t)){if(k[2]==='__lang')openLang();return k[1]}
+  return 'سؤال خوبی است! 🤔 هنوز جوابش را نمی‌دانم. دربارهٔ ایستگاه‌ها، کلمه‌های انگلیسی، امنیت یا دفتر دیجیتال بپرس؛ یا از یک بزرگ‌تر کمک بگیر.';
+}
+ParsehAgent.init({
+  hello:'سلام هنرمند باهوش! 🎨 من دستیار و همراه تو در دنیای Google هستم. هرجا سؤال داشتی یا خواستی بدانی قدم بعدی چیست، بپرس تا با هم جلو برویم!',
+  ready:'آماده',fail:'⚠️ ارتباط با دستیار برقرار نشد. کمی بعد دوباره امتحان کن.',
+  reply:async q=>localReply(q),
+  quick:{help:'می‌خوام کمک بگیرم. می‌تونی راهنمایی‌م کنی؟','next-step':'قدم بعدی چیست؟',words:'کلمه‌ها را ترجمه کن',safety:'امنیت',splash:'کمک برای Splash Canvas'}
+});
+function openCoach(){const c=document.getElementById('agent-window');c.scrollIntoView({behavior:'smooth',block:'center'});$('#agent-input').focus({preventScroll:true})}
+
+/* ---------- download ---------- */
+$('#btnDl').onclick=()=>{
+  const c=document.documentElement.cloneNode(true);
+  $$('.toast,dialog[open]',c).forEach(n=>n.removeAttribute&&n.removeAttribute('open'));
+  $$('.toast',c).forEach(n=>n.remove());
+  $('#msgs',c).innerHTML='';$('#galGrid',c).innerHTML='';
+  $$('.drawer',c).forEach(d=>d.classList.remove('open'));
+  $$('textarea',c).forEach(t=>t.textContent='');
+  $$('.drawer-head',c).forEach(b=>b.setAttribute('aria-expanded','false'));
+  const blob=new Blob(['<!DOCTYPE html>\n'+c.outerHTML],{type:'text/html;charset=utf-8'}),u=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=u;a.download='parseh-kids.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);
+  toast('📥 فایل parseh-kids.html دانلود شد!');
+};
+
+/* ---------- init ---------- */
+renderProg();renderNotes();
+</script>
+</body>
+</html>
